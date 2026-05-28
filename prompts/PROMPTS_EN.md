@@ -88,7 +88,7 @@ Please make a comprehensive judgment based on the above image parsing results an
 
 ---
 
-## Stage 1.5: Official Brand Online Verification Prompt
+## Official Brand Online Verification Prompt
 
 **Objective:** If Stage 1 detects a well-known brand impersonation risk, this step queries the web to verify authenticity.
 
