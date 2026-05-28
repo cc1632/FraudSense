@@ -1,0 +1,6 @@
+PyYAML
+Pillow
+requests
+dashscope
+zhipuai
+tqdm
